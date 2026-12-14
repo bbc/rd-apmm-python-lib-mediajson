@@ -58,7 +58,8 @@ MEDIAJSON_DATA = {
                    TimeRange(Timestamp(417798916, 999, -1), Timestamp(417798915, 0, -1), TimeRange.INCLUSIVE),
                    TimeRange(Timestamp(417798916, 999, -1), Timestamp(417798915, 0), TimeRange.INCLUSIVE),
                    TimeRange.from_start(Timestamp(417798916, 999, -1), TimeRange.INCLUSIVE),
-                   TimeRange.from_end(Timestamp(417798916, 999, -1), TimeRange.INCLUSIVE)]
+                   TimeRange.from_end(Timestamp(417798916, 999, -1), TimeRange.INCLUSIVE),
+                   TimeRange.from_single_timestamp(Timestamp(417798915, 0))]
 }
 
 MEDIAJSON_STRING = '{"foo": "bar", "baz": ["boop", "beep"], "boggle": {"cat": "\\u732b", "kitten": "\\u5b50\\u732b"}, '\
@@ -67,7 +68,8 @@ MEDIAJSON_STRING = '{"foo": "bar", "baz": ["boop", "beep"], "boggle": {"cat": "\
     '"timestamps": ["417798915:0", "-417798915:0"],'\
     '"timeranges": ["[417798915:0_417798916:999]", "(417798915:0_417798916:999)", "[417798915:0_417798916:999)",'\
     '"(417798915:0_417798916:999]", "()", "_", "[417798915:0_", "(417798915:0_", "_417798915:0]", "_417798915:0)",'\
-    '"[-417798916:999_-417798915:0]", "[-417798916:999_417798915:0]", "[-417798916:999_", "_-417798916:999]"]}'
+    '"[-417798916:999_-417798915:0]", "[-417798916:999_417798915:0]", "[-417798916:999_", "_-417798916:999]",'\
+    '"[417798915:0]"]}'
 
 
 class TestJSONDecode(unittest.TestCase):
