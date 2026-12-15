@@ -49,7 +49,6 @@ jobs:
     environment:
       name: 'publish-packages'
     needs: SharedCIWorkflow
-    if: ${{ startsWith(env.CHECKOUT_REF, 'refs/tags/') }}
     env:
       PYTHON_VERSION: ${{ inputs.pythonVersion || '3.10' }}
     steps:
